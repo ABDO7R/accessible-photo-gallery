@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Water &amp; Stone | Accessible Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body onload="addTabFocus()">
+  <a class="skip" href="#photos">Skip to photos</a>
+  <main>
+    <header>
+      <h1>Water &amp; Stone</h1>
+      <p>Hover over a photo or use Tab to preview it. Press Shift + Tab to move back.</p>
+    </header>
+    <div id="image" role="status"><span id="caption">Hover over an image below to display here.</span></div>
+    <section id="photos" aria-labelledby="photo-title" tabindex="-1">
+      <h2 id="photo-title">Landscape photographs</h2>
+      <div class="grid">
+      <figure class="tile" onmouseover="upDate(this)" onmouseleave="unDo(this)"
+              onfocus="upDate(this)" onblur="unDo(this)">
+        <img src="photo-10.jpg" alt="Evergreen treetops overlook a deep blue lake and distant mountains." width="1000" height="650">
+        <figcaption>Beyond the pines</figcaption>
+      </figure>
+      <figure class="tile" onmouseover="upDate(this)" onmouseleave="unDo(this)"
+              onfocus="upDate(this)" onblur="unDo(this)">
+        <img src="photo-11.jpg" alt="A river winds through a grassy valley beneath misty forested hills." width="1000" height="650">
+        <figcaption>The quiet bend</figcaption>
+      </figure>
+      <figure class="tile" onmouseover="upDate(this)" onmouseleave="unDo(this)"
+              onfocus="upDate(this)" onblur="unDo(this)">
+        <img src="photo-15.jpg" alt="A narrow waterfall drops into a rocky stream below a wooded slope." width="1000" height="650">
+        <figcaption>Falling water</figcaption>
+      </figure>
+      <figure class="tile" onmouseover="upDate(this)" onmouseleave="unDo(this)"
+              onfocus="upDate(this)" onblur="unDo(this)">
+        <img src="photo-16.jpg" alt="Driftwood and rocks frame a blue lake beneath a clear sky." width="1000" height="650">
+        <figcaption>At the shore</figcaption>
+      </figure>
+      <figure class="tile" onmouseover="upDate(this)" onmouseleave="unDo(this)"
+              onfocus="upDate(this)" onblur="unDo(this)">
+        <img src="photo-28.jpg" alt="Bright green trees surround a rocky stream with small cascades." width="1000" height="650">
+        <figcaption>Green gorge</figcaption>
+      </figure>
+      <figure class="tile" onmouseover="upDate(this)" onmouseleave="unDo(this)"
+              onfocus="upDate(this)" onblur="unDo(this)">
+        <img src="photo-29.jpg" alt="Snow-dusted peaks rise on both sides of a steep rocky valley." width="1000" height="650">
+        <figcaption>Into the alpine valley</figcaption>
+      </figure>
+      </div>
+    </section>
+    <footer>Photographs sourced from <a href="https://picsum.photos/">Lorem Picsum</a>.</footer>
+  </main>
+</body>
+</html>
+
